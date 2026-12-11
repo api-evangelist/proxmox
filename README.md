@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Proxmox Virtual Environment (Proxmox VE) is an open-source server virtualization platform that combines KVM hypervisor and LXC containers, software-defined storage and networking, and clustering and high- availability features in a single web-managed solution. The Proxmox VE API exposes all platform operations under /api2/json on port 8006, including node, cluster, storage, pool, and access management endpoints. Supported authentication methods include stateless API tokens (PVEAPIToken header) and ticket-based sessions issued via /access/ticket.
+Proxmox develops powerful and efficient open-source server solutions, most notably the Proxmox Virtual Environment (Proxmox VE) platform. Proxmox VE combines the KVM hypervisor and LXC containers with software-defined storage, networking, and clustering, delivering a unified web‑managed solution for virtualization, high‑availability, and infrastructure automation. The platform’s REST API, available under /api2/json on port 8006, provides comprehensive access to nodes, clusters, storage, pools, and access management, supporting authentication via API tokens (PVEAPIToken) and ticket‑based sessions. Proxmox also offers complementary products such as Proxmox Backup Server and Proxmox Mail Gateway, emphasizing a broad ecosystem for data protection and mail services.
 
 **Areas:** Virtualization · KVM · Containers · LXC · Clustering · Open Source
 
@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Proxmox Agentic Access](https://apis.io/agentic-access/proxmox/proxmox-agentic-access/)
+- [Proxmox VE Agentic Access](https://apis.io/agentic-access/proxmox/proxmox-agentic-access/)
 
 #### Collections (5)
 
@@ -100,13 +100,34 @@ Postman and Open Collection request collections.
 - [Proxmox VE Access Containers API](https://apis.io/collections/proxmox/open-proxmox-containers-api/)
 - [Proxmox VE Access Nodes API](https://apis.io/collections/proxmox/open-proxmox-nodes-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Proxmox VE Access Api Phrasing Overlay](https://apis.io/overlays/proxmox/proxmox-access-api-phrasing-overlay/)
+- [Proxmox VE Cluster Api Phrasing Overlay](https://apis.io/overlays/proxmox/proxmox-cluster-api-phrasing-overlay/)
+- [Proxmox VE Containers Api Phrasing Overlay](https://apis.io/overlays/proxmox/proxmox-containers-api-phrasing-overlay/)
+- [Proxmox VE Nodes Api Phrasing Overlay](https://apis.io/overlays/proxmox/proxmox-nodes-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Proxmox VE API Rules](https://apis.io/rules/proxmox/proxmox-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Proxmox Authentication](https://apis.io/security/proxmox/proxmox-authentication/)
-- [Proxmox Domain Security](https://apis.io/security/proxmox/proxmox-domain-security/)
-- [Proxmox Vulnerability Disclosure](https://apis.io/security/proxmox/proxmox-vulnerability-disclosure/)
+- [Proxmox VE Authentication](https://apis.io/security/proxmox/proxmox-authentication/)
+- [Proxmox VE Domain Security](https://apis.io/security/proxmox/proxmox-domain-security/)
+- [Proxmox VE Vulnerability Disclosure](https://apis.io/security/proxmox/proxmox-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Proxmox VE Plans Pricing](https://apis.io/plans/proxmox/proxmox-plans-pricing/)
 
 ## Where to find this API
 
@@ -114,22 +135,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.proxmox.com)
 - [Documentation](https://pve.proxmox.com/pve-docs/)
+- [Getting started](https://www.proxmox.com/en/products/proxmox-mail-gateway/get-started)
 - [Pricing](https://www.proxmox.com/en/proxmox-virtual-environment/pricing)
+- [Support](https://www.proxmox.com/en/services/support-services/support)
+- [Security](https://pve.proxmox.com/wiki/Security_Reporting)
+- [Privacy policy](https://www.proxmox.com/en/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 24.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 50.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,6 +177,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
